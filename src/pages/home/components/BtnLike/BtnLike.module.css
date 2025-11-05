@@ -1,0 +1,13 @@
+.btnLike{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid #EBF1F7;
+    border-radius: 60px;
+    background-color: white;
+    padding: 8px;
+}
+.iconUnLike{
+    color: rgb(160, 15, 19);
+    fill: rgb(160, 15, 19);
+}

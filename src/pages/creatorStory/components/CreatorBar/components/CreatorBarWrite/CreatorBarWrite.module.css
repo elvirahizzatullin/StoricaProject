@@ -1,0 +1,19 @@
+.tBar{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #E7E9F0;
+    padding: 20px;
+    margin: 0 20px;
+    width: 800px;
+    height: 500px;
+}
+.wrTa{
+    border: 2px solid #EDEEF8;
+    resize: none;
+    box-shadow: 0 0 12px #bcbfc64a;
+    border-radius: 15px;
+    padding: 15px;
+    width: 800px;
+    height: 460px;
+}

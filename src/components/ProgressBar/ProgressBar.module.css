@@ -1,0 +1,12 @@
+.progressBar{
+    width: 230px;
+    height: 10px;
+    background-color: #E9ECF2;
+    border-radius: 15px;
+}
+.progress{
+    width: 40%;
+    height: 10px;
+    background-color: #6C5CE7;
+    border-radius: 15px;
+}

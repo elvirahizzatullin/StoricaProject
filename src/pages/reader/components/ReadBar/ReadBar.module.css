@@ -1,0 +1,80 @@
+.readBar{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background-color: #f9f9f9;
+    border: 1px solid #E7E9F0;
+    box-shadow: 0 0 12px #bcbfc64a;
+    border-radius: 8px;
+    gap: 12px;
+    padding: 15px;
+    margin: 20px 0;
+    width: 860px;
+    height: 96%;
+}
+.topReadBar{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+    height: 90%;
+}
+.mainText{
+    overflow: hidden;
+}
+.chapterBar{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+.chapterInfo{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}
+.chapterInfo p{
+    background-color: #F5F6FA;
+    padding: 6px 15px;
+    border-radius: 20px;
+}
+.chapterName{
+    font-size: 24px;
+    font-weight: 500;
+}
+.btnReadBar{
+    display: flex;
+    flex-direction: row;;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+.btnR{
+    width: 130px;
+    height: 38px;
+    padding: 0;
+}
+.bottomReadBar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: row;
+}
+.btnReadBar{
+    display: flex;
+    gap:20px;
+    align-items: center;
+    margin: 0;
+}
+.infoReadBar{
+    display: flex;
+    flex-direction: row;
+    text-align: center;
+    gap: 20px;
+    font-size: 14px;
+    color: #666666;
+}
+.infoReadBar p{
+    background-color: #F5F6FA;
+    padding: 9px 15px;
+    border-radius: 20px;
+}

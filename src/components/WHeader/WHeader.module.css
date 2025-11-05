@@ -1,0 +1,24 @@
+.topBar{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    height: 60px;
+}
+.topBarLeft{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    width: 800px;
+    gap: 15px;
+}
+.topBarRight{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 15px;
+}
+.btn{
+    background: white;
+}

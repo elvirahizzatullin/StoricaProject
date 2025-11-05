@@ -1,0 +1,12 @@
+.btnRead{
+    background-color: #6C5CE7;
+    border: none;
+    border-radius: 18px;
+    color: white;
+    padding: 10px 40px;
+    font-size: 16px;
+    transition: all 0.5s ease-in;
+}
+.btnRead:hover{
+    transform: scale(1.08);
+}

@@ -1,0 +1,9 @@
+.rewardCards{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    padding-left:30px;
+    gap: 10px;
+    width: 65%;
+    height: 200px;
+}

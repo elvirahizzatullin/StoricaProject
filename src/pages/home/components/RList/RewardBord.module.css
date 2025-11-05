@@ -1,0 +1,25 @@
+.rewardBord{
+    width: 50%;
+    height: 390px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    background-color: #F2F1FE;
+    border: 1px solid #E4E7F4;
+    border-radius: 29px;
+    padding: 20px;
+}
+.buttonsReward{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    background-color: white;
+    padding: 10px;
+    border-radius: 16px;
+}
+.btnW{
+    width: 48%;
+}
+.btnM{
+    width: 48%;
+}

@@ -1,0 +1,138 @@
+.clubHero {
+    display: flex;
+    gap: 40px;
+    padding: 2% 3%;
+    border-radius: 15px;
+    margin: 33px;
+    width: 96%;
+    height:30%;
+    background: #F5F6FA;
+}
+
+.clubImageContainer {
+    flex-shrink: 0;
+}
+
+.clubImage {
+    width: 250px;
+    height: 250px;
+    border-radius: 30px;
+    object-fit: cover;
+    border: 3px solid #E4E7F4;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.clubMainInfo {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.clubTitle {
+    font-size: 36px;
+    font-weight: 700;
+    color: #5D626F;
+    margin: 0;
+}
+
+.clubDescription {
+    font-size: 18px;
+    color: #A6AAB7;
+    line-height: 1.6;
+    margin: 0;
+}
+
+.clubAuthor {
+    font-size: 16px;
+    color: #8B90A0;
+    font-weight: 500;
+    margin: 0;
+}
+
+.clubStats {
+    display: flex;
+    gap: 30px;
+    margin-top: 10px;
+}
+
+.stat {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #5D626F;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.stat svg {
+    color: #8B90A0;
+}
+
+.actionButtons {
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.joinBtn {
+    padding: 12px 40px;
+    background-color: #6C5CE7;
+    
+    border: none;
+    border-radius: 20px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+.joinBtn span{
+    color: white;
+}
+.joinBtn:hover {
+    background-color: #5A52E0;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(108, 99, 255, 0.3);
+}
+
+.shareBtn {
+    padding: 12px 40px;
+    background-color: white;
+    border: 2px solid #E4E7F4;
+    border-radius: 20px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.shareBtn:hover {
+    border-color: #6C63FF;
+    color: #6C63FF;
+    transform: translateY(-2px);
+}
+
+@media (max-width: 768px) {
+    .clubHero {
+        flex-direction: column;
+        padding: 30px 20px;
+        align-items: center;
+    }
+
+    .clubImage {
+        width: 200px;
+        height: 200px;
+    }
+
+    .clubTitle {
+        font-size: 28px;
+    }
+
+    .clubStats {
+        flex-wrap: wrap;
+    }
+
+    .actionButtons {
+        flex-direction: column;
+    }
+}

@@ -1,0 +1,108 @@
+.storyCard {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  background: white;
+  border: 1px solid #e8eaed;
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 12px;
+  transition: all 0.2s;
+  cursor: pointer;
+}
+
+.storyCard:hover {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  border-color: #d0d3d8;
+}
+
+.storyImage {
+  width: 64px;
+  height: 64px;
+  border-radius: 8px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.storyInfo {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+}
+
+.storyTitle {
+  font-size: 15px;
+  font-weight: 600;
+  color: #1a1a1a;
+  margin: 0;
+}
+
+.storyMeta {
+  font-size: 13px;
+  color: #5f6368;
+  margin: 0;
+}
+
+.storyProgress {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: #e8eaff;
+  color: #6366f1;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.progressIcon {
+  color: #6366f1;
+}
+
+.progressText {
+  font-weight: 600;
+}
+
+.storyStatus {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: #e8eaff;
+  color: #6366f1;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.statusIcon {
+  color: #6366f1;
+}
+
+.statusIconStarted {
+  color: #6366f1;
+}
+
+.statusText {
+  font-weight: 600;
+}
+
+.actionButton {
+  background: transparent;
+  border: 1px solid #e8eaed;
+  color: #5f6368;
+  font-size: 13px;
+  font-weight: 500;
+  padding: 8px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s;
+  white-space: nowrap;
+}
+
+.actionButton:hover {
+  background: #f1f3f4;
+  border-color: #d0d3d8;
+}

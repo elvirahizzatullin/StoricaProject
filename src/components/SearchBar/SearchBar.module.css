@@ -1,0 +1,22 @@
+.searchBar{
+    position: relative;
+    width: 70%;
+    display: flex;
+    justify-content: center;
+}
+.searchInput{
+    width: 100%;
+    height: 45px;
+    align-items: center;
+    border: 2px solid #EBF1F7;
+    border-radius: 22px;
+    padding-left: 37px;
+}
+.searchInput::placeholder{
+    font-size: 14px;
+}
+.searchIcon{
+    position: absolute;
+    left: 10px;
+    top: 10px;
+}

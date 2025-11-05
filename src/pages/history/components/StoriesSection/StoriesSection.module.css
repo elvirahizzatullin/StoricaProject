@@ -1,0 +1,19 @@
+.section {
+  margin-bottom: 40px;
+}
+
+.sectionTitle {
+  text-align: left;
+  font-size: 18px;
+  font-weight: 600;
+  color: #1a1a1a;
+  margin: 0 0 2px 0;
+}
+
+.sectionSubtitle {
+  text-align: left;
+  font-size: 13px;
+  color: #9aa0a6;
+  margin: 2px 0 12px 0;
+  font-weight: 500;
+}

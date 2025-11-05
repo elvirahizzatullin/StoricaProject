@@ -1,0 +1,20 @@
+.liveQuest {
+    display: flex;
+    flex-direction: column;
+    border:2px solid #F0F2F6;
+    box-sizing: border-box;
+    border-radius: 15px;
+    gap: 10px;
+    padding: 10px 15px;
+    height: 170px;
+}
+.liveQuestRow{
+    display: flex;
+    flex-direction: column;
+    font-size: 14px;
+    height: 120px;
+    overflow-y: auto;  
+}
+.hQuest{
+    font-size: 18px;
+}

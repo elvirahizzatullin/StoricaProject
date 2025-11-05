@@ -1,0 +1,8 @@
+.logoName{
+    font-family: 'Bauhaus 93', sans-serif;
+    font-size: 42px;
+    background: linear-gradient(100deg, #50169E 17%, #2D5CCA 91%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}

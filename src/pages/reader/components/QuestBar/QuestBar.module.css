@@ -1,0 +1,13 @@
+.questBar{
+    display: flex;
+    flex-direction: column;
+    background-color: #f9f9f9;
+    border: 1px solid #E7E9F0;
+    box-shadow: 0 0 12px #bcbfc64a;
+    border-radius: 8px;
+    gap: 10px;
+    padding: 15px;
+    margin: 20px;
+    width: 300px;
+    height: 96%;
+}

@@ -1,0 +1,67 @@
+.gamifiedStories{
+    display: flex;
+    flex-direction: row;
+    box-sizing: border-box;
+    width: 96%;
+    height:30%;
+    gap: 3%;
+    padding: 2% 3%;
+    background-color: #F5F6FA;
+    border-radius: 15px;
+    margin: 33px;
+}
+.gImg{
+    width: 20%;
+    height: auto;
+    border-radius: 12px;
+}
+.gDiscrB{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 75%;
+}
+.gText{
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+.gT{
+    font-size: 23.6px;
+    color: #484D5A;
+}
+.gA{
+    font-size: 16.5px;
+    color: #A1A5B2;
+}
+.gD{
+    font-size: 16.5px;
+    color: #6D717E;
+}
+.gBtns{
+    display: flex;
+    gap: 2%;
+}
+.btnL{
+    position: absolute;
+    background-color: #E4E2EF;
+    opacity: 0.92;
+    padding: 23px 8px;
+    border-radius: 50px;
+    top: 45%;
+    gap: 0;
+    left: 7px;
+}
+.btnR{
+    position: absolute;
+    background-color: #E4E2EF;
+    opacity: 0.92;
+    padding: 23px 8px;
+    border-radius: 50px;
+    gap: 0;
+    top: 45%;
+    right: 7px;
+}
+.mainGC{
+    position: relative;
+}

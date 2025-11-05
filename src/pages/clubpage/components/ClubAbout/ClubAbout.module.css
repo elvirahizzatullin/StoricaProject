@@ -1,0 +1,23 @@
+.section{
+    margin-bottom: 30px;
+}
+.sectionTitle {
+    font-size: 28px;
+    font-weight: 700;
+    color: #5D626F;
+    margin-bottom: 25px;
+}
+
+.aboutText {
+    font-size: 16px;
+    color: #8B90A0;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.highlights {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}
+

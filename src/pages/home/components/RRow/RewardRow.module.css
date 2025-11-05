@@ -1,0 +1,28 @@
+.rewardRow{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px;
+    border: 2px solid #e0e0e0;
+    background-color: white;
+    border-radius: 18px;
+    height: 50px;
+    width: 100%;
+}
+.rowLeft{
+    display: flex;
+    align-items: center;
+    width: 70%;
+    gap: 8px;
+}
+.star{
+    background-color: white;
+    border: none;
+    width: 40px;
+}
+.num{
+    border: none;
+    background-color: #e0e0e0;
+    padding: 5px 12px;
+    border-radius: 100px;
+}

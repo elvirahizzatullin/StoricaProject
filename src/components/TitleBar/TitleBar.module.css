@@ -1,0 +1,14 @@
+.titleBar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 1%;
+}
+.firstText{
+    font-size: 21.1px;
+    color: #5C626B;
+}
+.lastText{
+    font-size: 14.9px;
+    color: #A3A8B1;
+}

@@ -1,0 +1,56 @@
+.club{
+    display: flex;
+    flex-direction: column;
+    width: 275px;
+    height: 286px;
+    border: 2px solid #E4E7F4;
+    border-radius: 19px;
+    background-color: #F2F1FE;
+}
+
+.clubImg{
+    width: 70px;
+    height: 70px;
+    border-radius: 25px;
+}
+.clubImgContainer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 120px;
+}
+.clubInfo {
+    display: flex;
+    flex-direction: column;
+    padding: 0 15px;
+    gap: 5px;
+}
+.clubTitle {
+    font-size: 18px;
+    font-weight: 600;
+    color: #5D626F;
+}
+.clubDescription {
+    font-size: 14px;
+    color: #A6AAB7;
+}
+.view{
+    display: flex;
+    justify-content: center;
+}
+.viewBtn{
+    width: 90%;
+    border: 2px solid #EBF1F7;
+    border-radius: 20px;
+    background-color: white;
+    color: #5D626F;
+    font-size: 14px;
+    font-weight: 500;
+}
+.clubDetailsV{
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    gap: 25px;
+}

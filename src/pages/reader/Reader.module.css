@@ -1,0 +1,11 @@
+.reader{
+    height: 100%;
+    width: 100%;
+}
+.allBar{
+    display: flex;
+    height: 79%;
+    width: 100%;
+    flex-direction: row;
+    justify-content: space-between;
+}

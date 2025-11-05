@@ -1,0 +1,41 @@
+{
+  "users": [{
+    "id": 0,
+    "nick":"Elly",
+    "email":"elly@gmail.com",
+    "password":"kkdk34",
+    "history": [1, 3],
+    "favorites": [1]
+},
+{
+    "id": 1,
+    "nick":"Fen",
+    "email":"fen@gmail.com",
+    "password":"kkfd64",
+    "history": [2, 6, 7],
+    "favorites": [2, 6]
+},
+{
+    "id": 2,
+    "nick":"Joi",
+    "email":"joi@gmail.com",
+    "password":"ffdk39",
+    "history": [0, 6],
+    "favorites": [6]
+},
+{
+    "id": 3,
+    "nick":"Sem",
+    "email":"sem@gmail.com",
+    "password":"lldk48",
+    "history": [1, 2, 6],
+    "favorites": [1, 2]
+},
+{
+    "id": 4,
+    "nick":"Lay",
+    "email":"lay@gmail.com",
+    "password":"kkdkh4",
+    "history": [3, 5, 7],
+    "favorites": [3, 7]
+}]}

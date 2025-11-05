@@ -1,0 +1,16 @@
+.footer{
+    background-color: white;
+    border: 1px solid #E4E7F4;
+    border-top-left-radius: 29px;
+    border-top-right-radius: 29px;
+    margin: 20px 10px 5px 10px;
+    padding: 20px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+.leftFooter{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}

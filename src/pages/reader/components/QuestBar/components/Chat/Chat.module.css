@@ -1,0 +1,33 @@
+.chat{
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    border:2px solid #F0F2F6;
+    box-sizing: border-box;
+    border-radius: 15px;
+    gap: 10px;
+    padding: 15px;
+    height: 340px;
+}
+.hChat{
+    font-size: 20px;
+    font-weight: 500;
+}
+.chatInput{
+    position: relative;
+    width: 99%;
+    display: flex;
+    justify-content: center;
+}
+.messageInput{
+    width: 100%;
+    height: 40px;
+    border: 2px solid #EBF1F7;
+    border-radius: 15px;
+    padding-left: 37px;
+}
+.messageIcon{
+    position: absolute;
+    left: 10px;
+    top: 7.5px;
+}

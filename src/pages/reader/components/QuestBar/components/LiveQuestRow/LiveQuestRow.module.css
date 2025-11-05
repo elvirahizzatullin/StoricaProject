@@ -1,0 +1,18 @@
+.liveQuestRow{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+.points{
+    background-color: #6C5CE7;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 20px;
+}
+.quest{
+    display: flex;
+    align-items: center;
+    color: #5F646D;
+    gap: 5px;
+}

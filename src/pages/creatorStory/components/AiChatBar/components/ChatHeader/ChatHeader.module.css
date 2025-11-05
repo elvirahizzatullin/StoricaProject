@@ -1,0 +1,27 @@
+.chatHeader{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #F6F5FE;
+    border: 1px solid #E7E9F0;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+    gap: 12px;
+    padding: 15px;
+    margin: 0;
+    width: 650px;
+    height: 90px;
+}
+.hChat{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 15px;
+    width: 150px;
+    font-size: 22px;
+    font-weight: 500;
+}
+.chatHeader p{
+    color: #5B5A65;
+}

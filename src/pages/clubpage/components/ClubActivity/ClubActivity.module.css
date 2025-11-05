@@ -1,0 +1,16 @@
+.section {
+    margin-bottom: 50px;
+}
+
+.sectionTitle {
+    font-size: 28px;
+    font-weight: 700;
+    color: #5D626F;
+    margin-bottom: 25px;
+}
+
+.activityList {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}

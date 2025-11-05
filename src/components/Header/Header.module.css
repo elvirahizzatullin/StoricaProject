@@ -1,0 +1,23 @@
+.header{
+    margin: 1%;
+    padding: 1%;
+    width: 98%;
+    height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border: 2px solid #EDF2F7;
+    border-radius: 6px;
+    gap: 4%;
+}
+.btnGroup{
+    display: flex;
+    width: 27.5rem;
+    gap: 4%;
+}
+.logoSearch{
+    display: flex;
+    align-items: center;
+    width: 60%;
+    gap:4%;
+}
